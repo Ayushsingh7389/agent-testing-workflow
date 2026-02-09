@@ -9,8 +9,10 @@ function subtract(a, b) {
 
 console.log("Sum: ", add(10, 5));
 console.log("Difference: ", subtract(10, 5));
-function doCalculation(x, y) {
-    let a = x * y; // x and y are not descriptive
-    console.log("doing math..."); 
-    return a;
+// Clean code after AI feedback
+function multiplyNumbers(firstNumber, secondNumber) {
+    if (typeof firstNumber !== 'number' || typeof secondNumber !== 'number') {
+        return "Please provide valid numbers";
+    }
+    return firstNumber * secondNumber;
 }
