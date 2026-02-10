@@ -24,3 +24,8 @@ function divideNumbers(a, b) {
     return a / b;
 }
 console.log("Division Result: ", divideNumbers(20, 5));
+// Function added for Phase 3 - Part 2
+function power(base, exponent) {
+    return Math.pow(base, exponent);
+}
+console.log("Power Result: ", power(2, 3));
